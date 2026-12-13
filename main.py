@@ -5,7 +5,7 @@ import os
 
 app = Flask(__name__)
 
-app.secret_key = os.environ.get("SECRET_KEY", "jhbvytf5e45bnoniobcftes")
+app.secret_key = os.environ.get("SECRET_KEY", "dev-only-not-secret")
 app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///database.db'
 
 db = SQLAlchemy(app)
