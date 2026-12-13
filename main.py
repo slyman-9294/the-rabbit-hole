@@ -60,6 +60,8 @@ def discovery():
 
 @app.route('/admin/')
 def admin():
+    if not session.get('is_admin'):
+        abort(401)
     return render_template('admin.html')
 
 
@@ -112,9 +114,11 @@ def admin_login():
         password = request.form['password']
 
         user = User.query.filter_by(email=email).first()
-        if user is None or not check_password_hash(user.password, password):
+        if user is None or not check_password_hash(user.password, password) or not user.is_admin:
             return render_template('admin-login.html', error='Wrong email or password')
 
+        session['name'] = user.name
+        session['is_admin'] = True
         return redirect(url_for('admin'))
 
     return render_template("admin-login.html")
