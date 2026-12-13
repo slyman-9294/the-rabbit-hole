@@ -1,12 +1,11 @@
 from flask import Flask, render_template, request, redirect, url_for, session, abort
 from flask_sqlalchemy import SQLAlchemy
 from werkzeug.security import generate_password_hash, check_password_hash
-
 import os
 
 app = Flask(__name__)
-app.secret_key = os.environ.get("SECRET_KEY", "jhbvytf5e45bnoniobcftes")
 
+app.secret_key = os.environ.get("SECRET_KEY", "jhbvytf5e45bnoniobcftes")
 app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///database.db'
 
 db = SQLAlchemy(app)
@@ -41,16 +40,7 @@ def profile():
 
 @app.route('/explore')
 def explore():
-    items = Discovery.query.all()
-    return render_template('explore.html', items=items)
-
-
-@app.route('/discovery/<int:id>')
-def discovery(id):
-    d = db.session.get(Discovery, id)
-    if d is None:
-        abort(404)
-    return render_template('discovery.html', d=d)
+    return render_template('explore.html')
 
 
 @app.route('/categories')
@@ -61,6 +51,11 @@ def categories():
 @app.route('/rabbit-hole')
 def rabbit_hole():
     return render_template('rabbit-hole.html')
+
+
+@app.route('/discovery')
+def discovery():
+    return render_template('discovery.html')
 
 
 @app.route('/admin/')
