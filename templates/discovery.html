@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The ocean has a sound — The Rabbit Hole</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='assets/style.css')}}">
+</head>
+<body>
+{% include 'nav.html' %}
+<div class="reading-progress" data-reading-progress></div>
+<main class="shell content-layout">
+    <article class="article">
+        <div class="eyebrow">MYSTERY · 8 MIN READ</div>
+        <h1>The ocean has a sound nobody can explain.</h1>
+        <p class="article-lead">In the vast quiet of the deep sea, scientists sometimes hear things that make them stop
+            and listen again.</p>
+        <div class="article-visual">◉</div>
+        <a href="/register" class="bookmark-btn" data-bookmark="deep-ocean">☆ Save discovery</a>
+        <p>The ocean is often described as a silent world. But beneath the surface, it is full of sound: the clicks of
+            whales, the crackle of tiny shrimp, shifting ice and distant geological activity.</p>
+        <h2>A signal from the deep</h2>
+        <p>Every so often, a sound arrives that is difficult to identify. Researchers compare recordings, study patterns
+            and look for clues in the environment. The process is a reminder that even in an age of satellites and
+            sensors, much of our planet remains unfamiliar.</p>
+        <h2>The interesting part</h2>
+        <p>Not every mysterious sound has an extraordinary explanation. Some turn out to be ice, weather, equipment or
+            animals behaving in unexpected ways. The investigation itself is what makes the story fascinating: science
+            often begins with a question that refuses to go away.</p>
+        <div class="feature">
+            <div>
+                <div class="eyebrow">Keep following the thread</div>
+                <h3>What else is hiding beneath the surface?</h3>
+                <p>Explore deep-sea mysteries and the strange life found in the darkest parts of the ocean.</p><a
+                    class="btn primary" href="/rabbit-hole">Follow this rabbit hole ↗</a></div>
+        </div>
+    </article>
+    <aside class="aside-card">
+        <div class="eyebrow">Related discoveries</div>
+        <h3>Keep exploring</h3><a href="/discovery">The deepest place on Earth ↗</a><a href="/discovery">Creatures
+        that make their own light ↗</a><a href="/discovery">How whales communicate ↗</a><a href="/explore">Browse
+        all discoveries ↗</a></aside>
+</main>
+<footer class="footer">
+    <div class="shell footer-inner"><span>© 2026 The Rabbit Hole. Follow your curiosity.</span>
+        <div class="footer-links"><a href="/explore">Explore</a><a href="/categories">Categories</a><a
+                href="/login">Sign in</a></div>
+    </div>
+</footer>
+<script src="{{url_for('static',filename='assets/js/app.js')}}"></script>
+</body>
+</html>

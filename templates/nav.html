@@ -1,0 +1,67 @@
+{# ============================================================
+   nav.html — the top bar, shared by every page.
+   Add it to a page with:  {% include 'nav.html' %}
+   ============================================================ #}
+
+<style>
+  /* The round icon + name button in the top-right */
+  .me { position: relative; }
+  .me summary { list-style: none; display: flex; align-items: center; gap: 8px;
+                border: 1px solid var(--line); border-radius: 99px;
+                padding: 4px 12px 4px 4px; cursor: pointer; }
+  .me summary::-webkit-details-marker { display: none; }
+  .me[open] summary, .me summary:hover { border-color: var(--lime); }
+  .me-av { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center;
+           background: var(--lime); color: #0c0e0d; font-weight: 700; }
+
+  /* The dropdown menu */
+  .me-menu { position: absolute; right: 0; top: calc(100% + 8px); min-width: 190px;
+             background: var(--panel); border: 1px solid var(--line);
+             border-radius: 12px; padding: 6px; z-index: 50; }
+  .me-menu b { display: block; padding: 10px; border-bottom: 1px solid var(--line); }
+  .me-menu a { display: block; padding: 9px 10px; border-radius: 8px;
+               color: var(--text); text-decoration: none; }
+  .me-menu a:hover { background: var(--panel2); }
+  .me-menu .out { color: var(--orange); }
+</style>
+
+<header class="topbar">
+  <div class="shell nav">
+
+    {# Logo: signed-in people go to /home, everyone else to / #}
+    <a class="brand" href="{{ '/home' if session.get('name') else '/' }}">
+      <span class="brand-mark">↗</span> the rabbit hole
+    </a>
+
+    {# Main links. request.path is the current address, so the current page gets underlined #}
+    <nav class="links">
+      <a class="{{ 'active' if request.path in ['/', '/home'] }}" href="{{ '/home' if session.get('name') else '/' }}">Home</a>
+      <a class="{{ 'active' if request.path == '/explore' }}" href="/explore">Explore</a>
+      <a class="{{ 'active' if request.path == '/categories' }}" href="/categories">Categories</a>
+      <a class="{{ 'active' if request.path == '/rabbit-hole' }}" href="/rabbit-hole">Rabbit Hole</a>
+    </nav>
+
+    <div class="nav-actions">
+      {% if session.get('name') %}
+        {# Signed in: show icon, first name and menu #}
+        <details class="me">
+          <summary>
+            <span class="me-av">{{ session['name'][0]|upper }}</span>
+            {{ session['name'].split()[0] }}
+          </summary>
+          <div class="me-menu">
+            <b>{{ session['name'] }}</b>
+            <a href="/profile">Your profile</a>
+            <a href="/library">Your library</a>
+            <a class="out" href="/logout">Sign out</a>
+          </div>
+        </details>
+      {% else %}
+        {# Not signed in: the normal buttons #}
+        <a class="btn" href="/login">Sign in</a>
+        <a class="btn primary" href="/register">Join free</a>
+      {% endif %}
+    </div>
+
+  </div>
+</header>

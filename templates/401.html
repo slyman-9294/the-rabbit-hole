@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Unauthorized — The Rabbit Hole</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0
+        }
+
+        body {
+            min-height: 100vh;
+            background: #0b1c7d;
+            font-family: Poppins, system-ui, sans-serif;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5vw;
+            padding: 40px;
+            flex-wrap: wrap;
+            position: relative;
+            overflow: hidden
+        }
+
+        body:before, body:after {
+            content: "";
+            position: absolute;
+            border-radius: 50%;
+            background: #1a2c94;
+            z-index: -1
+        }
+
+        body:before {
+            width: 60vw;
+            height: 40vw;
+            left: -25vw;
+            top: -25vw
+        }
+
+        body:after {
+            width: 80vw;
+            height: 40vw;
+            right: -30vw;
+            bottom: -28vw
+        }
+
+        svg {
+            width: min(380px, 80vw);
+            height: auto
+        }
+
+        .text {
+            text-align: center
+        }
+
+        .code {
+            font-size: 72px;
+            font-weight: 700;
+            color: #0b1c7d;
+            -webkit-text-stroke: 3px #fff;
+            letter-spacing: 4px;
+            line-height: 1
+        }
+
+        h1 {
+            color: #6ea8ff;
+            font-size: 24px;
+            font-weight: 600;
+            margin: 6px 0 2px
+        }
+
+        p {
+            font-size: 14px
+        }
+
+        h2 {
+            font-size: 14px;
+            font-weight: 600;
+            margin: 16px 0 6px
+        }
+
+        ol {
+            list-style: none;
+            padding: 0;
+            font-size: 13px;
+            line-height: 1.9
+        }
+
+        a {
+            color: #6ea8ff
+        }
+    </style>
+</head>
+<body>
+<svg viewBox="0 0 300 220" aria-hidden="true">
+    <circle cx="25" cy="70" r="12" fill="none" stroke="#3c5bd6" stroke-width="3"/>
+    <path d="M140 20h40v12h-40z" fill="#4a7cf5"/>
+    <circle cx="126" cy="18" r="8" fill="#cfe0ff"/>
+    <circle cx="136" cy="14" r="10" fill="#cfe0ff"/>
+    <rect x="70" y="35" width="76" height="160" rx="10" fill="#1a1a2e"/>
+    <rect x="75" y="42" width="66" height="146" rx="6" fill="#1f5bf2"/>
+    <circle cx="108" cy="70" r="11" fill="#fff"/>
+    <rect x="88" y="92" width="40" height="7" rx="3" fill="#fff"/>
+    <rect x="88" y="104" width="40" height="7" rx="3" fill="#fff"/>
+    <rect x="98" y="118" width="20" height="5" rx="2" fill="#f5a623"/>
+    <rect x="100" y="150" width="26" height="22" rx="3" fill="#fff"/>
+    <path d="M105 150v-8a8 8 0 0 1 16 0v8" fill="none" stroke="#fff" stroke-width="4"/>
+    <path d="M20 120l32-12 32 12v26c0 22-14 36-32 44-18-8-32-22-32-44z" fill="#4a90ff" stroke="#bcd6ff"
+          stroke-width="3"/>
+    <path d="M36 146l12 12 22-24" fill="none" stroke="#0b2a8a" stroke-width="7"/>
+    <circle cx="200" cy="72" r="11" fill="#f2c9a0"/>
+    <path d="M188 64h24l-4-9h-16z" fill="#14234f"/>
+    <path d="M186 85h28l4 60h-36z" fill="#14234f"/>
+    <path d="M190 145h9l-2 55h-8zM203 145h9l2 55h-8z" fill="#14234f"/>
+    <path d="M214 90l24-12 4 6-24 14z" fill="#14234f"/>
+    <rect x="236" y="70" width="10" height="14" rx="4" fill="#f2c9a0"/>
+    <path d="M184 105l22-8 22 8v14c0 16-10 24-22 30-12-6-22-14-22-30z" fill="#14a39a" stroke="#fff" stroke-width="3"/>
+    <rect x="199" y="116" width="14" height="12" rx="2" fill="#fff"/>
+    <path d="M202 116v-4a4 4 0 0 1 8 0v4" stroke="#fff" stroke-width="2.5" fill="none"/>
+</svg>
+<div class="text">
+    <div class="code">401</div>
+    <h1>Unauthorized Access</h1>
+    <p>Oops! You're not authorized to access this page.</p>
+    <h2>What can you do?</h2>
+    <ol>
+        <li>1. Check your credentials</li>
+        <li>2. Contact support</li>
+        <li>3. Go back to <a href="/">home page</a></li>
+    </ol>
+</div>
+</body>
+</html>

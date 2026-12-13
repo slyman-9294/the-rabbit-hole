@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Service unavailable — The Rabbit Hole</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0
+        }
+
+        body {
+            min-height: 100vh;
+            background: #0f1424;
+            color: #fff;
+            font-family: "Inter", system-ui, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6vw;
+            padding: 30px;
+            flex-wrap: wrap
+        }
+
+        .code {
+            font-size: clamp(70px, 11vw, 120px);
+            font-weight: 500;
+            line-height: 1
+        }
+
+        h1 {
+            color: #7b7fe0;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 4px;
+            margin: 14px 0 16px
+        }
+
+        hr {
+            width: 20px;
+            border: 0;
+            border-top: 2px solid #7b7fe0;
+            margin-bottom: 18px
+        }
+
+        p {
+            color: #b5b8c8;
+            font-size: 13px;
+            line-height: 1.8
+        }
+
+        svg {
+            width: min(340px, 85vw)
+        }
+    </style>
+</head>
+<body>
+<div>
+    <div class="code">503</div>
+    <h1>SERVICE UNAVAILABLE</h1>
+    <hr>
+    <p>The server is unavailable right now.<br>Please try again later.</p></div>
+<svg viewBox="0 0 320 200" fill="none" aria-hidden="true">
+    <pattern id="d" width="6" height="6" patternUnits="userSpaceOnUse">
+        <circle cx="1" cy="1" r=".8" fill="#3a3f5c"/>
+    </pattern>
+    <rect x="0" y="20" width="60" height="70" fill="url(#d)"/>
+    <path d="M20 70v80h40M120 150v30h120M260 110h30V40" stroke="#5a5f80" stroke-dasharray="3 3"/>
+    <circle cx="20" cy="150" r="3" fill="#7b7fe0"/>
+    <circle cx="240" cy="180" r="3" fill="#7b7fe0"/>
+    <circle cx="290" cy="40" r="5" stroke="#5a5f80"/>
+    <rect x="60" y="25" width="190" height="140" rx="6" fill="#141a2e" stroke="#4a5070"/>
+    <path d="M60 42h190" stroke="#4a5070"/>
+    <circle cx="72" cy="34" r="2.5" fill="#7b7fe0"/>
+    <circle cx="81" cy="34" r="2.5" fill="#7b7fe0"/>
+    <circle cx="90" cy="34" r="2.5" fill="#7b7fe0"/>
+    <path d="M135 75l8 8m0-8l-8 8M168 75l8 8m0-8l-8 8M150 85h10M140 100q15-10 30 0" stroke="#fff" stroke-width="2"/>
+    <path d="M110 118h50M110 128h90M110 138h20M137 138h30M172 138h20" stroke="#4a5070" stroke-width="3"/>
+    <path d="M137 138h30" stroke="#7b7fe0" stroke-width="3"/>
+    <circle cx="250" cy="140" r="26" fill="#2c3066" stroke="#7b7fe0"/>
+    <circle cx="250" cy="140" r="7" stroke="#fff" stroke-width="2"/>
+    <circle cx="250" cy="140" r="13" stroke="#fff" stroke-width="2" stroke-dasharray="4 3"/>
+</svg>
+</body>
+</html>

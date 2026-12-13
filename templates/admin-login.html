@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Admin login — The Rabbit Hole</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0
+        }
+
+        body {
+            min-height: 100vh;
+            background: radial-gradient(ellipse 80% 45% at 50% 100%, #1c3a33 0%, #1a2236 45%, #101112 100%), #101112;
+            color: #fff;
+            font-family: "Inter", system-ui, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 70px 16px 30px
+        }
+
+        .logo {
+            position: absolute;
+            top: 22px;
+            left: 22px;
+            font-weight: 700;
+            font-size: 17px;
+            color: #fff;
+            text-decoration: none;
+            display: flex;
+            gap: 8px;
+            align-items: center
+        }
+
+        .logo span {
+            background: linear-gradient(135deg, #7dd3fc, #a78bfa, #f9a8d4);
+            -webkit-background-clip: text;
+            color: transparent;
+            font-size: 20px
+        }
+
+        .card {
+            width: 100%;
+            max-width: 400px;
+            background: #1b1d1f;
+            border: 1px solid #2c2f33;
+            border-radius: 12px;
+            padding: 28px 24px
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 21px;
+            font-weight: 800
+        }
+
+        .sub {
+            text-align: center;
+            color: #a0a3a8;
+            font-size: 11px;
+            margin: 6px 0 24px
+        }
+
+        label {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            margin-bottom: 7px
+        }
+
+        label a {
+            color: #ddd;
+            font-size: 10px;
+            text-decoration: none
+        }
+
+        .in {
+            position: relative;
+            margin-bottom: 20px
+        }
+
+        input {
+            width: 100%;
+            background: #3a3c40;
+            border: 1px solid #55585d;
+            border-radius: 5px;
+            padding: 10px;
+            color: #fff;
+            font-size: 12px
+        }
+
+        input:focus {
+            outline: 2px solid #6d4aff;
+            outline-offset: 1px
+        }
+
+        .eye {
+            position: absolute;
+            right: 8px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: 0;
+            color: #bbb;
+            cursor: pointer;
+            font-size: 14px
+        }
+
+        .go {
+            width: 100%;
+            border: 0;
+            border-radius: 5px;
+            padding: 11px;
+            font-weight: 600;
+            color: #fff;
+            background: linear-gradient(180deg, #6d4aff, #4e2fd1);
+            cursor: pointer;
+            margin-top: 4px
+        }
+
+        select {
+            margin-top: 26px;
+            background: none;
+            border: 0;
+            color: #fff;
+            font-size: 11px
+        }
+
+        select option {
+            color: #000
+        }
+    </style>
+</head>
+<body>
+
+<a class="logo" href="/"><span class="brand-mark">↗</span>the rabbit hole</a>
+<form class="card" action="/admin/login" method="post">
+    <h1>WELCOME BACK!</h1>
+    <p class="sub">Log in to your account and seamlessly continue to where you left</p>
+    <label for="em">Email</label>
+    <div class="in"><input id="em" type="email" name="email" placeholder="Enter email" required></div>
+    <label for="pw">Password <a href="forgot-password.html">Forgot Password?</a></label>
+    <div class="in"><input id="pw" type="password" name="password" placeholder="Enter password" required>
+        <button type="button" class="eye" aria-label="Show password"
+                onclick="pw.type=pw.type==='password'?'text':'password'">👁
+        </button>
+    </div>
+    <p>{{error}}</p>
+    <button class="go">Login</button>
+    <select aria-label="Language">
+        <option>🌐 English</option>
+        <option>🌐 Français</option>
+        <option>🌐 Español</option>
+    </select>
+</form>
+</body>
+</html>

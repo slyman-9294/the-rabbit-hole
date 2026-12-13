@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Join the curious. — The Rabbit Hole</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='assets/style.css')}}">
+</head>
+<body>
+<header class="topbar">
+    <div class="shell nav"><a class="brand" href="/"><span class="brand-mark">↗</span> the rabbit hole</a>
+        <nav class="links"><a class="" href="/">Home</a><a class="active" href="/explore">Explore</a><a
+                class="" href="/categories">Categories</a><a class="" href="/rabbit-hole">Rabbit Hole</a></nav>
+        <div class="nav-actions"><a class="btn" href="/login">Sign in</a>
+            <a class="btn primary" href="/register">Join
+                free</a>
+        </div>
+    </div>
+</header>
+<main class="auth-wrap">
+    <section class="auth-card">
+        <div class="eyebrow">THE RABBIT HOLE</div>
+        <h1>Join the curious.</h1>
+        <p>Create your free account and keep every discovery close.</p>
+        <form method="post"><label class="field"><span>Your name</span>
+            <input type="text" name="name" placeholder="Your name" required></label>
+            <label class="field"><span>Email address</span>
+                <input type="email" name="email" placeholder="you@example.com" required></label><label
+                    class="field"><span>Password</span>
+                <input type="password" name="password" placeholder="At least 8 characters"
+                       required></label>
+            <button class="btn primary" type="submit">Join the curious.</button>
+        </form>
+        <p class="text-dander"> {{error}}</p>
+        <div class="auth-bottom">Already a member? <a href="/login">Sign in</a></div>
+    </section>
+</main>
+<footer class="footer">
+    <div class="shell footer-inner"><span>© 2026 The Rabbit Hole. Follow your curiosity.</span>
+        <div class="footer-links"><a href="/explore">Explore</a><a href="/categories">Categories</a><a
+                href="/login">Sign in</a></div>
+    </div>
+</footer>
+<script src="{{url_for('static',filename='assets/js/app.js')}}"></script>
+</body>
+</html>

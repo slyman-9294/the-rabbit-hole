@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Page not found — The Rabbit Hole</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0
+        }
+
+        body {
+            min-height: 100vh;
+            background: radial-gradient(ellipse at 45% 50%, #2a2a2e 0%, #16161a 60%, #0e0e10 100%);
+            font-family: "Inter", system-ui, sans-serif;
+            color: #fff;
+            overflow: hidden;
+            position: relative
+        }
+
+        body:before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: radial-gradient(1px 1px at 10% 20%, #fff8, transparent), radial-gradient(1px 1px at 80% 15%, #fff6, transparent), radial-gradient(1px 1px at 30% 80%, #fff5, transparent), radial-gradient(1px 1px at 70% 70%, #fff6, transparent), radial-gradient(1px 1px at 90% 50%, #fff5, transparent), radial-gradient(1px 1px at 15% 60%, #fff4, transparent), radial-gradient(1px 1px at 55% 10%, #fff5, transparent), radial-gradient(1px 1px at 45% 92%, #fff4, transparent);
+            background-size: 300px 300px
+        }
+
+        .notes {
+            position: absolute;
+            top: 4%;
+            right: 4%;
+            display: flex;
+            gap: 40px;
+            font-size: 11px;
+            line-height: 1.5;
+            color: #8a8a90;
+            max-width: 480px
+        }
+
+        .hole {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            width: min(70vw, 70vh);
+            aspect-ratio: 1;
+            transform: translate(-55%, -50%);
+            border-radius: 50%;
+            background: #fff;
+            box-shadow: 0 0 40px 10px #ffffffaa, 0 0 140px 50px #ffffff33
+        }
+
+        .core {
+            position: absolute;
+            inset: 3% 7% 7% 3%;
+            border-radius: 50%;
+            background: radial-gradient(circle at 40% 45%, #000 60%, #111 80%, #3a3a3a 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center
+        }
+
+        .core h1 {
+            font-weight: 400;
+            font-size: clamp(16px, 2.6vw, 26px);
+            line-height: 1.2;
+            margin-bottom: 22px
+        }
+
+        .core a {
+            background: #fff;
+            color: #111;
+            text-decoration: none;
+            font-size: 12px;
+            padding: 8px 18px;
+            border-radius: 3px
+        }
+
+        .core a:focus-visible {
+            outline: 2px solid #fff;
+            outline-offset: 3px
+        }
+
+        .moon {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            width: min(28vw, 28vh);
+            aspect-ratio: 1;
+            transform: translate(85%, 35%);
+            border-radius: 50%;
+            background: radial-gradient(circle at 38% 50%, #000 62%, #222 80%, #bbb 100%);
+            box-shadow: 4px 0 10px -4px #fff8
+        }
+
+        @media (max-width: 600px) {
+            .notes {
+                display: none
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="notes"><p>You've stumbled into a black hole — the only one that lets you escape!</p>
+    <p>Click below to return safely home and continue your journey through the cosmos.</p></div>
+<div class="hole">
+    <div class="core"><h1>Looks like<br>you got lost</h1><a href="/">Back to home</a></div>
+</div>
+<div class="moon"></div>
+</body>
+</html>

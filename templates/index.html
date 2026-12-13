@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Curiosity starts here — The Rabbit Hole</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='assets/style.css')}}">
+</head>
+<body>
+{% include 'nav.html' %}
+<main>
+    <section class="shell hero">
+        <div>
+            <div class="eyebrow">A home for curious minds</div>
+            <h1>One curious thought.<br><em>A thousand</em> new paths.</h1>
+            <p class="hero-copy">Follow the things that make you wonder. Discover strange facts, forgotten stories and
+                unexpected connections from all corners of the world.</p>
+            <div class="hero-actions">
+                <a class="btn primary" href="/explore">Start exploring ↗</a>
+
+                <a class="btn primary" href="/rabbit-hole">Take me somewhere</a>
+
+            </div>
+        </div>
+        <div class="hero-art">
+            <div class="orbit"></div>
+            <div class="core">↗</div>
+            <span class="orbit-label label-one">HISTORY</span><span class="orbit-label label-two">SCIENCE</span><span
+                class="orbit-label label-three">THE UNKNOWN</span></div>
+    </section>
+    <section class="shell section">
+        <div class="section-head">
+            <div>
+                <div class="eyebrow">Handpicked curiosities</div>
+                <h2>Fall into something interesting.</h2></div>
+            <a class="text-link" href="/explore">View all discoveries ↗</a></div>
+        <div class="grid"><a class="story-card" href="/discovery">
+            <div class="story-art art-blue"><span>◉</span></div>
+            <div class="story-body">
+                <div class="meta">MYSTERY · 8 MIN READ</div>
+                <h3>The ocean has a sound nobody can explain</h3>
+                <p>A strange underwater signal sent scientists searching for answers.</p>
+                <div class="story-foot"><span>DISCOVER</span><span>↗</span></div>
+            </div>
+        </a><a class="story-card" href="/discovery">
+            <div class="story-art "><span>⌂</span></div>
+            <div class="story-body">
+                <div class="meta">HISTORY · 6 MIN READ</div>
+                <h3>The town that disappeared overnight</h3>
+                <p>A place erased from maps, leaving behind more questions than answers.</p>
+                <div class="story-foot"><span>DISCOVER</span><span>↗</span></div>
+            </div>
+        </a><a class="story-card" href="/discovery">
+            <div class="story-art art-purple"><span>◌</span></div>
+            <div class="story-body">
+                <div class="meta">PSYCHOLOGY · 5 MIN READ</div>
+                <h3>Your memory is not as reliable as you think</h3>
+                <p>The surprising ways your brain quietly rewrites the past.</p>
+                <div class="story-foot"><span>DISCOVER</span><span>↗</span></div>
+            </div>
+        </a></div>
+    </section>
+    <section class="shell section">
+        <div class="feature">
+            <div>
+                <div class="eyebrow">Your next obsession is one click away</div>
+                <h2>Don't know what you're looking for? That's the fun part.</h2>
+                <p>Let curiosity take the wheel. Pick a starting point and see where the connections lead.</p>
+                <div class="hero-actions"><a class="btn primary" href="/rabbit-hole">Enter the rabbit hole ↗</a>
+                </div>
+            </div>
+            <div class="feature-symbol">◎</div>
+        </div>
+    </section>
+    <section class="shell section">
+        <div class="section-head">
+            <div>
+                <div class="eyebrow">Fresh from the archive</div>
+                <h2>Recently uncovered.</h2></div>
+            <a class="text-link" href="/explore">Explore more ↗</a></div>
+        <div class="grid"><a class="story-card" href="/discovery">
+            <div class="story-art art-orange"><span>✳</span></div>
+            <div class="story-body">
+                <div class="meta">SCIENCE · 7 MIN READ</div>
+                <h3>What happens if you fall into Jupiter?</h3>
+                <p>A journey into a world with no solid ground.</p>
+                <div class="story-foot"><span>DISCOVER</span><span>↗</span></div>
+            </div>
+        </a><a class="story-card" href="/discovery">
+            <div class="story-art art-gold"><span>⌘</span></div>
+            <div class="story-body">
+                <div class="meta">TECHNOLOGY · 9 MIN READ</div>
+                <h3>The internet's forgotten first communities</h3>
+                <p>Before social media, people built strange little corners of the web.</p>
+                <div class="story-foot"><span>DISCOVER</span><span>↗</span></div>
+            </div>
+        </a><a class="story-card" href="/discovery">
+            <div class="story-art art-blue"><span>✧</span></div>
+            <div class="story-body">
+                <div class="meta">GEOGRAPHY · 4 MIN READ</div>
+                <h3>The place where four countries almost meet</h3>
+                <p>A tiny geographical curiosity with a surprisingly big story.</p>
+                <div class="story-foot"><span>DISCOVER</span><span>↗</span></div>
+            </div>
+        </a></div>
+    </section>
+</main>
+<footer class="footer">
+    <div class="shell footer-inner"><span>© 2026 The Rabbit Hole. Follow your curiosity.</span>
+        <div class="footer-links"><a href="/explore">Explore</a><a href="/categories">Categories</a><a
+                href="/login">Sign in</a></div>
+    </div>
+</footer>
+<script src="{{url_for('static',filename='assets/js/app.js')}}"></script>
+</body>
+</html>

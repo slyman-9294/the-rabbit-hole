@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Profile — The Rabbit Hole</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+{% include 'nav.html' %}
+<main class="shell">
+    <section class="page-intro">
+        <div class="eyebrow">Your corner of the archive</div>
+        <h1>Your profile.</h1></section>
+    <section class="section">
+        <div class="profile-head">
+            <div class="avatar">Y</div>
+            <div><h2 style="font-size:28px;margin:0">Your curious self</h2>
+                <p class="muted" style="margin:3px 0">Member since today</p></div>
+        </div>
+        <div class="stats">
+            <div class="stat"><strong>0</strong><span>Discoveries saved</span></div>
+            <div class="stat"><strong>0</strong><span>Rabbit holes</span></div>
+            <div class="stat"><strong>0</strong><span>Topics explored</span></div>
+        </div>
+        <div class="empty-state"><p>Your profile and reading activity will appear here once you sign in.</p><a
+                class="btn primary" href="login.html">Sign in</a></div>
+    </section>
+</main>
+<footer class="footer">
+    <div class="shell footer-inner"><span>© 2026 The Rabbit Hole. Follow your curiosity.</span>
+        <div class="footer-links"><a href="explore.html">Explore</a><a href="categories.html">Categories</a><a
+                href="login.html">Sign in</a></div>
+    </div>
+</footer>
+<script src="js/app.js"></script>
+</body>
+</html>

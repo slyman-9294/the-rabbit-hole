@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Follow the thread — The Rabbit Hole</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='assets/style.css') }}">
+</head>
+<body>
+{% include 'nav.html' %}
+<main class="shell">
+    <section class="page-intro">
+        <div class="eyebrow">One idea leads to another</div>
+        <h1>Follow the thread.</h1>
+        <p>Start with one question. Follow the connections. See where curiosity takes you.</p></section>
+    <section class="section">
+        <div class="rabbit-map">
+            <svg class="map-lines" viewBox="0 0 1000 430" preserveAspectRatio="none">
+                <line x1="500" y1="215" x2="140" y2="100"/>
+                <line x1="500" y1="215" x2="850" y2="100"/>
+                <line x1="500" y1="215" x2="160" y2="350"/>
+                <line x1="500" y1="215" x2="850" y2="350"/>
+                <line x1="500" y1="215" x2="500" y2="55"/>
+                <line x1="500" y1="215" x2="500" y2="390"/>
+            </svg>
+            <a class="node main" href="/discovery">The deep ocean</a><a class="node n1" href="/discovery">Bioluminescence</a><a
+                class="node n2" href="/discovery">Lost shipwrecks</a><a class="node n3" href="/discovery">Unknown
+            species</a><a class="node n4" href="/discovery">Ocean sound</a><a class="node n5" href="/discovery">Extreme
+            pressure</a><a class="node n6" href="/discovery">The Mariana Trench</a></div>
+        <div class="section-head">
+            <div>
+                <div class="eyebrow">Where could this lead?</div>
+                <h2>Choose your next path.</h2></div>
+        </div>
+        <div class="grid"><a class="story-card" href="/discovery">
+            <div class="story-art art-blue"><span>◉</span></div>
+            <div class="story-body">
+                <div class="meta">MYSTERY · 8 MIN READ</div>
+                <h3>The ocean has a sound nobody can explain</h3>
+                <p>A strange underwater signal sent scientists searching for answers.</p>
+                <div class="story-foot"><span>DISCOVER</span><span>↗</span></div>
+            </div>
+        </a><a class="story-card" href="/discovery">
+            <div class="story-art "><span>⌂</span></div>
+            <div class="story-body">
+                <div class="meta">HISTORY · 6 MIN READ</div>
+                <h3>The town that disappeared overnight</h3>
+                <p>A place erased from maps, leaving behind more questions than answers.</p>
+                <div class="story-foot"><span>DISCOVER</span><span>↗</span></div>
+            </div>
+        </a><a class="story-card" href="/discovery">
+            <div class="story-art art-purple"><span>◌</span></div>
+            <div class="story-body">
+                <div class="meta">PSYCHOLOGY · 5 MIN READ</div>
+                <h3>Your memory is not as reliable as you think</h3>
+                <p>The surprising ways your brain quietly rewrites the past.</p>
+                <div class="story-foot"><span>DISCOVER</span><span>↗</span></div>
+            </div>
+        </a></div>
+    </section>
+</main>
+<footer class="footer">
+    <div class="shell footer-inner"><span>© 2026 The Rabbit Hole. Follow your curiosity.</span>
+        <div class="footer-links"><a href="/explore">Explore</a><a href="/categories">Categories</a><a
+                href="/login">Sign in</a></div>
+    </div>
+</footer>
+<script src="{{ url_for('static', filename='assets/js/app.js') }}"></script>
+</body>
+</html>

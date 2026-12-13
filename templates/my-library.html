@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your library — The Rabbit Hole</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='assets/style.css') }}">
+  <style>
+    /* ---------- Page header ---------- */
+    .lib-head { padding: 48px 0 26px; display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; }
+    .lib-head h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(38px, 6vw, 60px); margin: 6px 0 0; }
+    .lib-count { color: var(--muted); font-size: 14px; }
+
+    /* ---------- Shared card + section styles ---------- */
+    .lib-section { margin-bottom: 40px; }
+    .lib-section h2 { font-size: 19px; margin: 0 0 14px; display: flex; justify-content: space-between; align-items: baseline; }
+    .lib-section h2 small { color: var(--muted); font-weight: 400; font-size: 13px; }
+    .lib-card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 16px; color: inherit; text-decoration: none; display: block; transition: border-color .2s; }
+    .lib-card:hover { border-color: var(--lime); }
+    .lib-bar { height: 6px; background: var(--line); border-radius: 9px; margin: 10px 0 6px; }
+    .lib-bar i { display: block; height: 100%; background: var(--lime); border-radius: 9px; }
+
+    /* ---------- Continue reading (2 wide cards) ---------- */
+    .lib-continue { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .lib-continue .lib-card { display: flex; gap: 16px; align-items: center; }
+    .lib-continue .story-art { width: 96px; height: 80px; flex: none; border-radius: 12px; }
+
+    /* ---------- Saved discoveries (grid of cards) ---------- */
+    .lib-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+    .lib-grid .story-art { height: 120px; border-radius: 12px; margin-bottom: 12px; }
+    .lib-grid b { display: block; margin-top: 4px; line-height: 1.3; }
+
+    /* ---------- Collections (folders) ---------- */
+    .lib-folders { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 14px; }
+    .lib-folder { text-align: center; padding: 22px 16px; }
+    .lib-folder span { font-size: 30px; display: block; margin-bottom: 8px; }
+    .lib-new { border-style: dashed; color: var(--muted); }
+
+    /* ---------- Finished list ---------- */
+    .lib-done a { display: flex; justify-content: space-between; padding: 12px 0; border-top: 1px solid var(--line); color: inherit; text-decoration: none; }
+    .lib-done a:hover { color: var(--lime); }
+
+    @media (max-width: 720px) { .lib-continue { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+{% include 'nav.html' %}
+
+<main class="shell">
+
+  <!-- PAGE HEADER -->
+  <section class="lib-head">
+    <div>
+      <div class="eyebrow">YOUR LIBRARY</div>
+      <h1>Everything you've collected, {{ session['name'].split()[0] }}.</h1>
+    </div>
+    <span class="lib-count">5 saved · 2 in progress · 3 finished</span>
+  </section>
+
+  <!-- CONTINUE READING (sample content: will come from the Reading table) -->
+  <section class="lib-section">
+    <h2>Continue reading</h2>
+    <div class="lib-continue">
+      <a class="lib-card" href="/discovery/1">
+        <div class="story-art art-blue"></div>
+        <div style="flex:1">
+          <div class="meta">OCEANS · 8 MIN</div>
+          <b>The ocean has a sound nobody can explain</b>
+          <div class="lib-bar"><i style="width:60%"></i></div>
+          <small class="muted">60% · about 3 min left</small>
+        </div>
+      </a>
+      <a class="lib-card" href="/discovery/2">
+        <div class="story-art art-purple"></div>
+        <div style="flex:1">
+          <div class="meta">SCIENCE · 6 MIN</div>
+          <b>What happens if you fall into Jupiter?</b>
+          <div class="lib-bar"><i style="width:25%"></i></div>
+          <small class="muted">25% · about 5 min left</small>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- SAVED DISCOVERIES (sample content: will come from the Saved table) -->
+  <section class="lib-section">
+    <h2>Saved discoveries <small>5 stories</small></h2>
+    <div class="lib-grid">
+      <a class="lib-card" href="/discovery/3"><div class="story-art art-gold"></div><div class="meta">HISTORY</div><b>The town that disappeared overnight</b></a>
+      <a class="lib-card" href="/discovery/4"><div class="story-art art-orange"></div><div class="meta">PSYCHOLOGY</div><b>Your memory is not as reliable as you think</b></a>
+      <a class="lib-card" href="/discovery/5"><div class="story-art art-blue"></div><div class="meta">NATURE</div><b>Why octopuses have three hearts</b></a>
+      <a class="lib-card" href="/discovery/6"><div class="story-art art-purple"></div><div class="meta">TECHNOLOGY</div><b>The internet's forgotten first communities</b></a>
+      <a class="lib-card" href="/discovery/7"><div class="story-art art-gold"></div><div class="meta">GEOGRAPHY</div><b>The place where four countries almost meet</b></a>
+    </div>
+  </section>
+
+  <!-- COLLECTIONS (sample content: folders users make to group saves) -->
+  <section class="lib-section">
+    <h2>Your collections</h2>
+    <div class="lib-folders">
+      <div class="lib-card lib-folder"><span>🪐</span><b>Space</b><br><small class="muted">3 stories</small></div>
+      <div class="lib-card lib-folder"><span>🏛️</span><b>Strange history</b><br><small class="muted">2 stories</small></div>
+      <div class="lib-card lib-folder lib-new"><span>＋</span>New collection</div>
+    </div>
+  </section>
+
+  <!-- FINISHED (sample content: Reading rows that reached 100%) -->
+  <section class="lib-section">
+    <h2>Finished</h2>
+    <div class="lib-done">
+      <a href="/discovery/8"><span>Why you can't tickle yourself</span><span class="muted">Body ↗</span></a>
+      <a href="/discovery/9"><span>The dancing plague of 1518</span><span class="muted">History ↗</span></a>
+      <a href="/discovery/10"><span>Why barcodes look the way they do</span><span class="muted">Everyday ↗</span></a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="shell footer-inner">
+    <span>© 2026 The Rabbit Hole. Follow your curiosity.</span>
+    <div class="footer-links"><a href="/explore">Explore</a><a href="/categories">Categories</a><a href="/profile">Profile</a></div>
+  </div>
+</footer>
+<script src="{{ url_for('static', filename='assets/js/app.js') }}"></script>
+</body>
+</html>

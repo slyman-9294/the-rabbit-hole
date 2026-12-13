@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Categories — The Rabbit Hole</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='assets/style.css')}}">
+</head>
+<body>
+{% include 'nav.html' %}
+<main class="shell">
+    <section class="page-intro">
+        <div class="eyebrow">Choose your curiosity</div>
+        <h1>Every subject has a rabbit hole.</h1>
+        <p>Pick a world to explore. You never know what you'll find along the way.</p></section>
+    <section class="section">
+        <div class="grid"><a class="story-card" href="/explore">
+            <div class="story-art art-purple"><span>?</span></div>
+            <div class="story-body">
+                <div class="meta">EXPLORE CATEGORY</div>
+                <h3>Mystery</h3>
+                <p>Unsolved questions, strange events and unexplained phenomena.</p>
+                <div class="story-foot"><span>OPEN COLLECTION</span><span>↗</span></div>
+            </div>
+        </a><a class="story-card" href="/explore">
+            <div class="story-art art-blue"><span>✳</span></div>
+            <div class="story-body">
+                <div class="meta">EXPLORE CATEGORY</div>
+                <h3>Science</h3>
+                <p>The discoveries that reveal how our universe works.</p>
+                <div class="story-foot"><span>OPEN COLLECTION</span><span>↗</span></div>
+            </div>
+        </a><a class="story-card" href="/explore">
+            <div class="story-art art-orange"><span>⌂</span></div>
+            <div class="story-body">
+                <div class="meta">EXPLORE CATEGORY</div>
+                <h3>History</h3>
+                <p>Forgotten people, lost places and moments that changed everything.</p>
+                <div class="story-foot"><span>OPEN COLLECTION</span><span>↗</span></div>
+            </div>
+        </a><a class="story-card" href="/explore">
+            <div class="story-art "><span>◌</span></div>
+            <div class="story-body">
+                <div class="meta">EXPLORE CATEGORY</div>
+                <h3>Psychology</h3>
+                <p>The curious machinery behind the human mind.</p>
+                <div class="story-foot"><span>OPEN COLLECTION</span><span>↗</span></div>
+            </div>
+        </a><a class="story-card" href="/explore">
+            <div class="story-art art-blue"><span>⌘</span></div>
+            <div class="story-body">
+                <div class="meta">EXPLORE CATEGORY</div>
+                <h3>Technology</h3>
+                <p>Ideas and inventions shaping the world around us.</p>
+                <div class="story-foot"><span>OPEN COLLECTION</span><span>↗</span></div>
+            </div>
+        </a><a class="story-card" href="/explore">
+            <div class="story-art art-gold"><span>✧</span></div>
+            <div class="story-body">
+                <div class="meta">EXPLORE CATEGORY</div>
+                <h3>Geography</h3>
+                <p>Remarkable places and unexpected corners of Earth.</p>
+                <div class="story-foot"><span>OPEN COLLECTION</span><span>↗</span></div>
+            </div>
+        </a></div>
+    </section>
+</main>
+<footer class="footer">
+    <div class="shell footer-inner"><span>© 2026 The Rabbit Hole. Follow your curiosity.</span>
+        <div class="footer-links"><a href="/explore">Explore</a><a href="/categories">Categories</a><a
+                href="/login">Sign in</a></div>
+    </div>
+</footer>
+<script src="{{url_for('static',filename='assets/js/app.js')}}"></script>
+</body>
+</html>
